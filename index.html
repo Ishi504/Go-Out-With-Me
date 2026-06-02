@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A Very Important Question 💌</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <div class="hearts-bg" id="hearts"></div>
+
+  <!-- Main question screen -->
+  <div class="screen" id="main-screen">
+    <div class="card">
+      <div class="emoji-wrap" id="main-emoji">🌹</div>
+      <h1 id="main-question">Would you like to go out with me?</h1>
+      <p class="subtitle" id="subtitle">I promise it'll be worth it 🥺</p>
+
+      <div class="btn-area" id="btn-area">
+        <button class="btn-yes" id="btn-yes" onclick="sayYes()">Yes! 💖</button>
+        <button class="btn-no"  id="btn-no"  onclick="sayNo()">No</button>
+      </div>
+
+      <p class="popup-msg" id="popup-msg"></p>
+    </div>
+  </div>
+
+  <!-- Yes screen -->
+  <div class="screen hidden" id="yes-screen">
+    <div class="card yes-card">
+      <div class="confetti-row">🎉 🎊 🎉</div>
+      <div class="big-heart">💖</div>
+      <h1 class="yes-title">She said YES!!</h1>
+      <p class="yes-sub">Best day ever!! 🥰<br>I can't stop smiling right now...</p>
+      <div class="rose-row">🌹 ✨ 💌 ✨ 🌹</div>
+      <p class="yes-footer">You made me the happiest person alive 💘</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
